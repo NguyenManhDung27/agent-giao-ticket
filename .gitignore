@@ -1,0 +1,15 @@
+# Bí mật: không bao giờ đưa lên GitHub
+.env
+*.env
+credentials*.json
+
+# Kết quả chạy và dữ liệu nội bộ của n8n
+output/
+.n8n/
+
+# Python
+__pycache__/
+.venv/
+
+# File tạm của Excel khi đang mở
+~$*.xlsx
